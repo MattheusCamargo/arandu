@@ -252,15 +252,29 @@ def validate_generated_docs(root: Path, findings: list[Finding]) -> None:
         add(findings, "error", "graph.stale", Path("DEPENDENCY_GRAPH.md"), "Dependency graph is stale")
 
 
+def _mask_markdown_code(text: str) -> str:
+    def keep_newlines(match: re.Match[str]) -> str:
+        return "".join("\n" if ch == "\n" else " " for ch in match.group(0))
+
+    text = re.sub(r"(?m)^[ \t]*(`{3,}|~{3,})[^\n]*\n[\s\S]*?^[ \t]*\1[ \t]*$", keep_newlines, text)
+    text = re.sub(r"`[^`\n]+`", keep_newlines, text)
+    return text
+
+
 def validate_markdown_links(root: Path, findings: list[Finding]) -> None:
     pattern = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
     for path in root.rglob("*.md"):
         text = path.read_text("utf-8", errors="replace")
-        for match in pattern.finditer(text):
+        scan_text = _mask_markdown_code(text)
+        for match in pattern.finditer(scan_text):
             raw = match.group(1).strip()
             if not raw:
                 continue
-            target_text = raw.split()[0].strip("<>")
+            target_text = raw.split()[0]
+            if target_text.startswith("<") and target_text.endswith(">"):
+                target_text = target_text[1:-1]
+            if "<" in target_text or ">" in target_text:
+                continue
             if target_text.startswith(("#", "http://", "https://", "mailto:", "tel:", "data:")):
                 continue
             target_text = unquote(target_text.split("#", 1)[0])
