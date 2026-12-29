@@ -530,6 +530,32 @@
   },
   "schemaVersion": "1.0.0",
   "skills": {
+    "ab-testing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/ab-testing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "ad-creative": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/ad-creative/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "adr-setup": {
       "allowedTools": [
         "Read",
@@ -540,6 +566,114 @@
         "Bash"
       ],
       "path": "skills/adr-setup/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "ads": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/ads/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "ai-cold-outreach": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/ai-cold-outreach/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "ai-pricing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/ai-pricing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "ai-sdr": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/ai-sdr/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "ai-seo": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/ai-seo/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "ai-ugc-ads": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/ai-ugc-ads/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "alethe": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/alethe/SKILL.md",
+      "scripts": [
+        "skills/alethe/scripts/diagram.py",
+        "skills/alethe/scripts/hook.py",
+        "skills/alethe/scripts/orchestrate.py"
+      ],
+      "version": "1.0.0"
+    },
+    "analytics": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/analytics/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -571,6 +705,58 @@
       "scripts": [],
       "version": "1.1.0"
     },
+    "archify-pr": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/archify-pr/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "archify-review": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/archify-review/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "archify-tuning": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/archify-tuning/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "architect": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/architect/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "architecture": {
       "allowedTools": [
         "Read",
@@ -579,6 +765,77 @@
       ],
       "path": "skills/architecture/SKILL.md",
       "scripts": [],
+      "version": "1.0.0"
+    },
+    "arena": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/arena/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "aso": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/aso/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "attribution": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/attribution/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "automate-me": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/automate-me/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "aws-advisor": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/aws-advisor/SKILL.md",
+      "scripts": [
+        "skills/aws-advisor/scripts/architecture_validator.py",
+        "skills/aws-advisor/scripts/cost_considerations.py",
+        "skills/aws-advisor/scripts/generate_diagram.py",
+        "skills/aws-advisor/scripts/security_review.py",
+        "skills/aws-advisor/scripts/well_architected_review.py"
+      ],
       "version": "1.0.0"
     },
     "bash-linux": {
@@ -617,6 +874,32 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "benchmark-checklist": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "blast-radius": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/blast-radius/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "brainstorming": {
       "allowedTools": [
         "Read",
@@ -624,6 +907,19 @@
         "Grep"
       ],
       "path": "skills/brainstorming/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "bro": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/bro/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -640,6 +936,235 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "cavecrew": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/cavecrew/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-commit": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-commit/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-compress": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-compress/SKILL.md",
+      "scripts": [
+        "skills/caveman-compress/scripts/__init__.py",
+        "skills/caveman-compress/scripts/__main__.py",
+        "skills/caveman-compress/scripts/benchmark.py",
+        "skills/caveman-compress/scripts/cli.py",
+        "skills/caveman-compress/scripts/compress.py",
+        "skills/caveman-compress/scripts/detect.py",
+        "skills/caveman-compress/scripts/validate.py"
+      ],
+      "version": "1.0.0"
+    },
+    "caveman-discover": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-discover/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-evidence-review": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-evidence-review/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-explore": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-explore/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-help": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-help/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-learn": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-learn/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-manage": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-manage/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-optimize": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-optimize/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-review": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-review/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-setup": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-setup/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "caveman-stats": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/caveman-stats/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "chaos-engineering": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/chaos-engineering/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "chrome-devtools": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/chrome-devtools/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "churn-prevention": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/churn-prevention/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "clean-code": {
       "allowedTools": [
         "Read",
@@ -649,6 +1174,32 @@
       "path": "skills/clean-code/SKILL.md",
       "scripts": [],
       "version": "2.0.0"
+    },
+    "cloudflare-deploy": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/cloudflare-deploy/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "co-marketing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/co-marketing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
     },
     "code-review": {
       "allowedTools": [
@@ -697,6 +1248,162 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "codenavi": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/codenavi/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "coding-guidelines": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/coding-guidelines/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "cold-email": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/cold-email/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "community-marketing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/community-marketing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "competitor-profiling": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/competitor-profiling/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "competitors": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/competitors/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "component-common-domain-detection": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/component-common-domain-detection/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "component-flattening-analysis": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/component-flattening-analysis/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "component-identification-sizing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/component-identification-sizing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "confluence-assistant": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/confluence-assistant/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "content-strategy": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/content-strategy/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "content-to-pipeline": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/content-to-pipeline/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "context-compression": {
       "allowedTools": [
         "Read",
@@ -705,6 +1412,22 @@
       ],
       "path": "skills/context-compression/SKILL.md",
       "scripts": [],
+      "version": "1.0.0"
+    },
+    "conversion-tracking": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/conversion-tracking/SKILL.md",
+      "scripts": [
+        "skills/conversion-tracking/scripts/build_recipe.py",
+        "skills/conversion-tracking/scripts/check_recipes.py"
+      ],
       "version": "1.0.0"
     },
     "coordinator-mode": {
@@ -721,6 +1444,188 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "copy-editing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/copy-editing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "copywriting": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/copywriting/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "core-web-vitals": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/core-web-vitals/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "correct": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/correct/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "coupling-analysis": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/coupling-analysis/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "create-adr": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/create-adr/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "create-product": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/create-product/SKILL.md",
+      "scripts": [],
+      "version": "1.1.0"
+    },
+    "create-rfc": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/create-rfc/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "create-tasks": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/create-tasks/SKILL.md",
+      "scripts": [],
+      "version": "4.0.0"
+    },
+    "create-technical-design-doc": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/create-technical-design-doc/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "create-verification-skill": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/create-verification-skill/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "cro": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/cro/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "cursor-subagent-creator": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/cursor-subagent-creator/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "customer-research": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/customer-research/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "database-design": {
       "allowedTools": [
         "Read",
@@ -733,6 +1638,32 @@
       "scripts": [
         "skills/database-design/scripts/schema_validator.py"
       ],
+      "version": "1.0.0"
+    },
+    "decomposition-planning-roadmap": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/decomposition-planning-roadmap/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "demo": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/demo/SKILL.md",
+      "scripts": [],
       "version": "1.0.0"
     },
     "deployment-procedures": {
@@ -771,6 +1702,19 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "directory-submissions": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/directory-submissions/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "dispatching-parallel-agents": {
       "allowedTools": [
         "Read",
@@ -784,6 +1728,32 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "do-task": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/do-task/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "docs-writer": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/docs-writer/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "documentation-templates": {
       "allowedTools": [
         "Read",
@@ -791,6 +1761,32 @@
         "Grep"
       ],
       "path": "skills/documentation-templates/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "domain-analysis": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/domain-analysis/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "domain-identification-grouping": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/domain-identification-grouping/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -807,6 +1803,62 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "emails": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/emails/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "events": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/events/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "evolutionary-modular-architecture": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/evolutionary-modular-architecture/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "excalidraw-studio": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/excalidraw-studio/SKILL.md",
+      "scripts": [
+        "skills/excalidraw-studio/scripts/add-arrow.py",
+        "skills/excalidraw-studio/scripts/add-icon-to-diagram.py",
+        "skills/excalidraw-studio/scripts/split-excalidraw-library.py"
+      ],
+      "version": "1.0.0"
+    },
     "executing-plans": {
       "allowedTools": [
         "Read",
@@ -817,6 +1869,58 @@
         "Bash"
       ],
       "path": "skills/executing-plans/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "expansion-retention": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/expansion-retention/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "figma": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/figma/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "figma-implement-design": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/figma-implement-design/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "figure-it-out": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/figure-it-out/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -833,6 +1937,19 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "free-tools": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/free-tools/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "frontend-architecture": {
       "allowedTools": [
         "Read",
@@ -842,6 +1959,19 @@
         "Grep"
       ],
       "path": "skills/frontend-architecture/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "frontend-blueprint": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/frontend-blueprint/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -886,6 +2016,36 @@
       ],
       "version": "1.0.0"
     },
+    "gh-address-comments": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/gh-address-comments/SKILL.md",
+      "scripts": [
+        "skills/gh-address-comments/scripts/fetch_comments.py"
+      ],
+      "version": "1.0.0"
+    },
+    "gh-fix-ci": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/gh-fix-ci/SKILL.md",
+      "scripts": [
+        "skills/gh-fix-ci/scripts/inspect_pr_checks.py"
+      ],
+      "version": "1.0.0"
+    },
     "grill-me": {
       "allowedTools": [
         "Read",
@@ -912,6 +2072,45 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "groundwork": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/groundwork/SKILL.md",
+      "scripts": [],
+      "version": "1.2.0"
+    },
+    "gtm-engineering": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/gtm-engineering/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "gtm-metrics": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/gtm-metrics/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "handoff": {
       "allowedTools": [
         "Read",
@@ -922,6 +2121,40 @@
         "Bash"
       ],
       "path": "skills/handoff/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "harness-eval": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/harness-eval/SKILL.md",
+      "scripts": [
+        "skills/harness-eval/scripts/doc_scope.py",
+        "skills/harness-eval/scripts/inventory_extract.py",
+        "skills/harness-eval/scripts/merge_agreement.py",
+        "skills/harness-eval/scripts/merge_usefulness.py",
+        "skills/harness-eval/scripts/slim_fanin.py",
+        "skills/harness-eval/scripts/surfaces_extract.py",
+        "skills/harness-eval/scripts/track_a_correctness.py"
+      ],
+      "version": "1.0.0"
+    },
+    "how": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/how/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -948,6 +2181,32 @@
       "scripts": [
         "skills/i18n-localization/scripts/i18n_checker.py"
       ],
+      "version": "1.0.0"
+    },
+    "image": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/image/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "impeccable": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/impeccable/SKILL.md",
+      "scripts": [],
       "version": "1.0.0"
     },
     "implement": {
@@ -989,6 +2248,19 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "influencer-marketing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/influencer-marketing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "intelligent-routing": {
       "allowedTools": [
         "Read",
@@ -998,6 +2270,136 @@
       "path": "skills/intelligent-routing/SKILL.md",
       "scripts": [],
       "version": "1.1.0"
+    },
+    "interrogate": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/interrogate/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "investigate-first": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/investigate-first/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "jira-assistant": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/jira-assistant/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "launch": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/launch/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "lead-enrichment": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/lead-enrichment/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "lead-magnets": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/lead-magnets/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "lean-build": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/lean-build/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "learning-opportunities": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/learning-opportunities/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "legacy-migration-planner": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/legacy-migration-planner/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "link-building": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/link-building/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
     },
     "lint-and-validate": {
       "allowedTools": [
@@ -1013,6 +2415,97 @@
       ],
       "version": "1.0.0"
     },
+    "maintain-verification-skill": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/maintain-verification-skill/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "make-guidelines": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/make-guidelines/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "marketing-council": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/marketing-council/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "marketing-ideas": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/marketing-ideas/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "marketing-loops": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/marketing-loops/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "marketing-plan": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/marketing-plan/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "marketing-psychology": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/marketing-psychology/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "mcp-builder": {
       "allowedTools": [
         "Read",
@@ -1022,6 +2515,19 @@
         "Grep"
       ],
       "path": "skills/mcp-builder/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "megacave": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/megacave/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1036,6 +2542,32 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "mermaid-studio": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/mermaid-studio/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "migration": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/migration/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "mobile-design": {
       "allowedTools": [
         "Read",
@@ -1047,6 +2579,71 @@
       "scripts": [
         "skills/mobile-design/scripts/mobile_audit.py"
       ],
+      "version": "1.0.0"
+    },
+    "modular-decomposition": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/modular-decomposition/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "modular-design-principles": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/modular-design-principles/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "multi-platform-launch": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/multi-platform-launch/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "nestjs-modular-monolith": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/nestjs-modular-monolith/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "netlify-deploy": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/netlify-deploy/SKILL.md",
+      "scripts": [],
       "version": "1.0.0"
     },
     "nextjs-react-expert": {
@@ -1065,6 +2662,19 @@
       ],
       "version": "1.0.0"
     },
+    "no-comments": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/no-comments/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "nodejs-best-practices": {
       "allowedTools": [
         "Read",
@@ -1077,6 +2687,110 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "not-your-babysitter": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/not-your-babysitter/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "nx-ci-monitor": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/nx-ci-monitor/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "nx-generate": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/nx-generate/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "nx-run-tasks": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/nx-run-tasks/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "nx-workspace": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/nx-workspace/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "offers": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/offers/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "onboarding": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/onboarding/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "paid-creative-ai": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/paid-creative-ai/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "parallel-agents": {
       "allowedTools": [
         "Read",
@@ -1084,6 +2798,71 @@
         "Grep"
       ],
       "path": "skills/parallel-agents/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "partner-affiliate": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/partner-affiliate/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "paywalls": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/paywalls/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "perf-astro": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/perf-astro/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "perf-lighthouse": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/perf-lighthouse/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "perf-web-optimization": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/perf-web-optimization/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1108,6 +2887,19 @@
         "Grep"
       ],
       "path": "skills/plan-writing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "playwright-skill": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/playwright-skill/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1202,6 +2994,58 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "popups": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/popups/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "positioning-icp": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/positioning-icp/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "poteto-help": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/poteto-help/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "poteto-mode": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/poteto-mode/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "powershell-windows": {
       "allowedTools": [
         "Read",
@@ -1225,6 +3069,331 @@
         "Bash"
       ],
       "path": "skills/pr/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "pricing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/pricing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-attack-the-premise": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-attack-the-premise/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-boundary-discipline": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-boundary-discipline/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-build-the-lever": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-build-the-lever/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-encode-lessons-in-structure": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-exhaust-the-design-space": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-exhaust-the-design-space/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-experience-first": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-experience-first/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-explain-the-number": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-explain-the-number/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-fix-root-causes": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-fix-root-causes/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-foundational-thinking": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-foundational-thinking/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-guard-the-context-window": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-guard-the-context-window/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-laziness-protocol": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-laziness-protocol/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-make-operations-idempotent": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-make-operations-idempotent/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-migrate-callers-then-delete-legacy-apis": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-minimize-reader-load": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-minimize-reader-load/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-model-the-domain": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-model-the-domain/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-never-block-on-the-human": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-never-block-on-the-human/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-outcome-oriented-execution": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-outcome-oriented-execution/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-prove-it-works": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-prove-it-works/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-redesign-from-first-principles": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-redesign-from-first-principles/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-separate-before-serializing-shared-state": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-sequence-verifiable-units": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-sequence-verifiable-units/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-subtract-before-you-add": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-subtract-before-you-add/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-test-behavior-not-implementation": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "principle-type-system-discipline": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/principle-type-system-discipline/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1265,6 +3434,45 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "product-marketing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/product-marketing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "programmatic-seo": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/programmatic-seo/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "prospecting": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/prospecting/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "prototype": {
       "allowedTools": [
         "Read",
@@ -1278,6 +3486,32 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "pstack-tdd": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/pstack-tdd/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "public-relations": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/public-relations/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "python-patterns": {
       "allowedTools": [
         "Read",
@@ -1287,6 +3521,71 @@
         "Grep"
       ],
       "path": "skills/python-patterns/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "rails-dev": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/rails-dev/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "react-best-practices": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/react-best-practices/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "react-composition-patterns": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/react-composition-patterns/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "react-native-expert": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/react-native-expert/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "recall": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/recall/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1310,6 +3609,58 @@
         "Grep"
       ],
       "path": "skills/red-team-tactics/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "referrals": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/referrals/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "reflect": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/reflect/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "remotion-motion-graphics": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/remotion-motion-graphics/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "render-deploy": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/render-deploy/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1352,6 +3703,19 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "reverse-engineer-marketing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/reverse-engineer-marketing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "review-that-runs": {
       "allowedTools": [
         "Read",
@@ -1362,6 +3726,19 @@
         "Bash"
       ],
       "path": "skills/review-that-runs/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "revops": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/revops/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1378,6 +3755,58 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "safe-refactor": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/safe-refactor/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "sales-enablement": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/sales-enablement/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "sales-motion-design": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/sales-motion-design/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "schema": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/schema/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "security-audit": {
       "allowedTools": [
         "Read",
@@ -1388,6 +3817,91 @@
         "Bash"
       ],
       "path": "skills/security-audit/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "security-best-practices": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/security-best-practices/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "security-ownership-map": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/security-ownership-map/SKILL.md",
+      "scripts": [
+        "skills/security-ownership-map/scripts/build_ownership_map.py",
+        "skills/security-ownership-map/scripts/community_maintainers.py",
+        "skills/security-ownership-map/scripts/query_ownership.py",
+        "skills/security-ownership-map/scripts/run_ownership_map.py"
+      ],
+      "version": "1.0.0"
+    },
+    "security-threat-model": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/security-threat-model/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "sentry": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/sentry/SKILL.md",
+      "scripts": [
+        "skills/sentry/scripts/sentry_api.py"
+      ],
+      "version": "1.0.0"
+    },
+    "seo": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/seo/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "seo-audit": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/seo-audit/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1429,6 +3943,45 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "shopify-developer": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/shopify-developer/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "show-me-your-work": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/show-me-your-work/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "signup": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/signup/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "simplify-code": {
       "allowedTools": [
         "Read",
@@ -1441,6 +3994,63 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "simplify-codebase": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/simplify-codebase/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "site-architecture": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/site-architecture/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "skill-architect": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/skill-architect/SKILL.md",
+      "scripts": [
+        "skills/skill-architect/scripts/validate_skill.py"
+      ],
+      "version": "1.0.0"
+    },
+    "skill-validator": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/skill-validator/SKILL.md",
+      "scripts": [
+        "skills/skill-validator/scripts/score_skill.py",
+        "skills/skill-validator/scripts/selftest.py"
+      ],
+      "version": "1.0.0"
+    },
     "skillify": {
       "allowedTools": [
         "Read",
@@ -1449,6 +4059,123 @@
         "Grep"
       ],
       "path": "skills/skillify/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "sms": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/sms/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "social": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/social/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "social-selling": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/social-selling/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "solana-ai-kit": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/solana-ai-kit/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "solana-skill-packs": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/solana-skill-packs/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "solana-token-extensions": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/solana-token-extensions/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "solo-founder-gtm": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/solo-founder-gtm/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "spec-driven-eval": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/spec-driven-eval/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "subagent-creator": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/subagent-creator/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1491,6 +4218,32 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "surgical-patch": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/surgical-patch/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "swarm": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/swarm/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "systematic-debugging": {
       "allowedTools": [
         "Read",
@@ -1498,6 +4251,19 @@
         "Grep"
       ],
       "path": "skills/systematic-debugging/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "tactical-ddd": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tactical-ddd/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1539,6 +4305,32 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "teach": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/teach/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "technical-writing": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/technical-writing/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "test-driven-development": {
       "allowedTools": [
         "Read",
@@ -1549,6 +4341,19 @@
         "Bash"
       ],
       "path": "skills/test-driven-development/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "test-value": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/test-value/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1567,6 +4372,51 @@
       ],
       "version": "1.0.0"
     },
+    "the-fool": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/the-fool/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "the-judge": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/the-judge/SKILL.md",
+      "scripts": [
+        "skills/the-judge/scripts/post_review.py",
+        "skills/the-judge/scripts/review_gate.py",
+        "skills/the-judge/scripts/scan_bypasses.py"
+      ],
+      "version": "1.0.0"
+    },
+    "the-jury": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/the-jury/SKILL.md",
+      "scripts": [
+        "skills/the-jury/scripts/tally.py"
+      ],
+      "version": "1.0.0"
+    },
     "threat-model": {
       "allowedTools": [
         "Read",
@@ -1577,6 +4427,196 @@
         "Bash"
       ],
       "path": "skills/threat-model/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "tlc-ai-seo": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-ai-seo/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "tlc-discover": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-discover/SKILL.md",
+      "scripts": [
+        "skills/tlc-discover/scripts/validate_design.py"
+      ],
+      "version": "1.0.0"
+    },
+    "tlc-frontend-design": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-frontend-design/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "tlc-generative-engine-optimization": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-generative-engine-optimization/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "tlc-implement": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-implement/SKILL.md",
+      "scripts": [
+        "skills/tlc-implement/scripts/check_commit.py",
+        "skills/tlc-implement/scripts/check_proofs.py",
+        "skills/tlc-implement/scripts/lean_config.py",
+        "skills/tlc-implement/scripts/lessons.py",
+        "skills/tlc-implement/scripts/selftest.py",
+        "skills/tlc-implement/scripts/validate_checks.py",
+        "skills/tlc-implement/scripts/validate_verification.py"
+      ],
+      "version": "1.0.0"
+    },
+    "tlc-plan": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-plan/SKILL.md",
+      "scripts": [
+        "skills/tlc-plan/scripts/lean_config.py",
+        "skills/tlc-plan/scripts/lessons.py",
+        "skills/tlc-plan/scripts/selftest.py",
+        "skills/tlc-plan/scripts/validate_plan.py"
+      ],
+      "version": "1.0.0"
+    },
+    "tlc-prd": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-prd/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "tlc-spec-driven": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-spec-driven/SKILL.md",
+      "scripts": [
+        "skills/tlc-spec-driven/scripts/check_commit.py",
+        "skills/tlc-spec-driven/scripts/check_proofs.py",
+        "skills/tlc-spec-driven/scripts/lean_config.py",
+        "skills/tlc-spec-driven/scripts/lessons.py",
+        "skills/tlc-spec-driven/scripts/selftest.py",
+        "skills/tlc-spec-driven/scripts/validate_spec.py",
+        "skills/tlc-spec-driven/scripts/validate_tasks.py",
+        "skills/tlc-spec-driven/scripts/validate_verification.py"
+      ],
+      "version": "1.0.0"
+    },
+    "tlc-spec-lean": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-spec-lean/SKILL.md",
+      "scripts": [
+        "skills/tlc-spec-lean/scripts/check_commit.py",
+        "skills/tlc-spec-lean/scripts/lean_config.py",
+        "skills/tlc-spec-lean/scripts/selftest.py",
+        "skills/tlc-spec-lean/scripts/validate_plan.py"
+      ],
+      "version": "1.0.0"
+    },
+    "tlc-tickets": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-tickets/SKILL.md",
+      "scripts": [
+        "skills/tlc-tickets/scripts/validate_tickets.py"
+      ],
+      "version": "1.0.0"
+    },
+    "tlc-trace": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-trace/SKILL.md",
+      "scripts": [
+        "skills/tlc-trace/scripts/pr_block.py",
+        "skills/tlc-trace/scripts/selftest.py"
+      ],
+      "version": "1.0.0"
+    },
+    "tlc-web-design-guidelines": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/tlc-web-design-guidelines/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1619,6 +4659,45 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "typescript-best-practices": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/typescript-best-practices/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "ultracave": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/ultracave/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "unslop": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/unslop/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "user-qa": {
       "allowedTools": [
         "Read",
@@ -1645,6 +4724,19 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "vercel-deploy": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/vercel-deploy/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "verification-before-completion": {
       "allowedTools": [
         "Read",
@@ -1658,6 +4750,19 @@
       "scripts": [],
       "version": "1.0.0"
     },
+    "verify-and-stop": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/verify-and-stop/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "verify-changes": {
       "allowedTools": [
         "Read",
@@ -1666,6 +4771,32 @@
         "Glob"
       ],
       "path": "skills/verify-changes/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "video": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/video/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "video-outreach": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/video-outreach/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1683,6 +4814,58 @@
       ],
       "version": "1.0.0"
     },
+    "watch-health": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/watch-health/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "watch-pr": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/watch-pr/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "web-accessibility": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/web-accessibility/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "web-best-practices": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/web-best-practices/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
     "web-design-guidelines": {
       "allowedTools": [
         "Read",
@@ -1691,6 +4874,19 @@
         "WebFetch"
       ],
       "path": "skills/web-design-guidelines/SKILL.md",
+      "scripts": [],
+      "version": "1.0.0"
+    },
+    "web-quality-audit": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/web-quality-audit/SKILL.md",
       "scripts": [],
       "version": "1.0.0"
     },
@@ -1707,6 +4903,19 @@
       "scripts": [
         "skills/webapp-testing/scripts/playwright_runner.py"
       ],
+      "version": "1.0.0"
+    },
+    "why": {
+      "allowedTools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "path": "skills/why/SKILL.md",
+      "scripts": [],
       "version": "1.0.0"
     },
     "writing-for-agents": {

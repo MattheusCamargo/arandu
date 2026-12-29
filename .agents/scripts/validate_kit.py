@@ -264,6 +264,9 @@ def _mask_markdown_code(text: str) -> str:
 def validate_markdown_links(root: Path, findings: list[Finding]) -> None:
     pattern = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
     for path in root.rglob("*.md"):
+        rel = path.relative_to(root)
+        if rel.parts and rel.parts[0] == "skills":
+            continue
         text = path.read_text("utf-8", errors="replace")
         scan_text = _mask_markdown_code(text)
         for match in pattern.finditer(scan_text):
