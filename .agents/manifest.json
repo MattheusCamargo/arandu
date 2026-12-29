@@ -432,6 +432,12 @@
   },
   "kitVersion": "2026.8.31",
   "rules": {
+    "arandu-protocol": {
+      "path": "rules/arandu-protocol.md",
+      "priority": "P0",
+      "trigger": "always_on",
+      "version": "1.0.0"
+    },
     "code-rules": {
       "path": "rules/code-rules.md",
       "priority": "P0",

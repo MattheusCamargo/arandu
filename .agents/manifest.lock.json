@@ -43,6 +43,7 @@
     "memory/project-conventions.md": "a121234b78e7d0c33908796e71eabde58c12e6becc36a4d3175f1b5b3a03c803",
     "memory/tech-decisions.md": "001f735f5fbc665c2bfedf3f637336cf3a25b4af7dcccd11739c8aff232e872c",
     "memory/user-preferences.md": "251ac5dea279b0bb18a5107ef599ef718837f5f60317c7728c370e83d74d5d37",
+    "rules/arandu-protocol.md": "2d119cb3c53de94776e329d2bfbb6a421c253af3dcd899fac089e595bb341a8d",
     "rules/code-rules.md": "3e602c516f195ddeb6fb986aa8cead49a0ebae8a48720f738d4642146dd510a5",
     "rules/core-protocol.md": "647becf363128a82e65ed9628f9ab82b0142692825b7f94f0e264ad6d1cacba2",
     "rules/design-rules.md": "73ee8f120e85939d04a7153bd7d2336cfb7d3025c9c6fc4b9003eca97e3f228b",
@@ -221,6 +222,6 @@
     "workflows/verify.md": "2dc26bcbe24c7e71571953da75629521ea3d7a0a444a7101e3601b39864971fc"
   },
   "kitVersion": "2026.8.31",
-  "manifestSha256": "2f662eae86d5fe5842cb3daf8558395f50c541d43c692710e067386224531035",
+  "manifestSha256": "d38311f9aecc144bfda5c4ffd383d4f5dbb6b937de0c40f0d019303de670a30a",
   "schemaVersion": "1.0.0"
 }
