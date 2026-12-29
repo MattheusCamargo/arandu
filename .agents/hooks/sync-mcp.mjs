@@ -23,7 +23,9 @@ function parseArgs(argv) {
 
 function readJson(file, fallback = null) {
   if (!fs.existsSync(file)) return fallback;
-  return JSON.parse(fs.readFileSync(file, 'utf8'));
+  const raw = fs.readFileSync(file, 'utf8').trim();
+  if (!raw) return fallback;
+  return JSON.parse(raw);
 }
 
 function containsPlaceholder(value) {
