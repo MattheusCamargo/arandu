@@ -61,12 +61,12 @@ test("release versions stay aligned across packages, locks, and toolkit", async 
 });
 
 test("public documentation reflects current paths and inventory", async () => {
-    for (const file of ["README.md", "README-VI.md"]) {
-        const content = await read(file);
-        assert.match(content, /\|\s*(?:\*\*)?Skills(?:\*\*)?\s*\|\s*47\s*\|/);
-        assert.doesNotMatch(content, /ln -s ~\/\.ag-kit\/\.agents \.agent(?:\s|$)/);
-        assert.match(content, /ag-kit rollback/);
-    }
+    const skillDirs = (await fse.readdir(path.join(repoRoot, ".agents", "skills"), { withFileTypes: true }))
+        .filter((entry) => entry.isDirectory());
+    const content = await read("README.md");
+    assert.match(content, new RegExp(`\\|\\s*(?:\\*\\*)?Skills(?:\\*\\*)?\\s*\\|\\s*${skillDirs.length}\\s*\\|`));
+    assert.doesNotMatch(content, /ln -s ~\/\.(?:ag-kit|arandu)\/\.agents \.agent(?:\s|$)/);
+    assert.match(content, /arandu rollback/);
 });
 
 test("published CLI package includes its runtime library", async () => {

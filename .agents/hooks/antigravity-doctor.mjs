@@ -255,7 +255,7 @@ export function diagnose(root) {
 }
 
 function printHuman(report) {
-  console.log(`AG Kit Antigravity doctor: ${report.root}`);
+  console.log(`Arandu Antigravity doctor: ${report.root}`);
   for (const [phase, passed] of Object.entries(report.phases)) console.log(`${passed ? '[PASS]' : '[FAIL]'} ${phase}`);
   for (const item of report.findings) console.log(`[${item.severity.toUpperCase()}] ${item.file} ${item.code} - ${item.message}`);
   console.log(`Counts: ${JSON.stringify(report.counts)}`);

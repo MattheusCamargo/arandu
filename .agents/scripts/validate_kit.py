@@ -119,8 +119,8 @@ def validate_kit_version(root: Path, findings: list[Finding]) -> None:
         add(findings, "error", "version.missing", Path("VERSION"), "VERSION is missing")
         return
     value = version_path.read_text("utf-8").strip()
-    if not re.fullmatch(r"\d{4}\.\d{1,2}\.\d{1,2}", value):
-        add(findings, "error", "version.invalid_calver", Path("VERSION"), f"Expected YYYY.M.D CalVer, got {value!r}")
+    if not is_semver(value):
+        add(findings, "error", "version.invalid_semver", Path("VERSION"), f"Expected SemVer X.Y.Z, got {value!r}")
 
 
 def validate_frontmatter(

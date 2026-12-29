@@ -22,7 +22,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const pkg = await fse.readJson(path.join(__dirname, "..", "package.json"));
 
-const REPO = "github:vudovn/ag-kit";
+const REPO = "github:MattheusCamargo/arandu";
 const AGENT_FOLDER = ".agents";
 const TEMP_FOLDER = ".temp_ag_kit";
 
@@ -61,7 +61,7 @@ const checkUpdate = async (quiet = false) => {
     try {
         const controller = new AbortController();
         const timeoutId = setTimeout(() => controller.abort(), 1500);
-        const response = await fetch("https://registry.npmjs.org/@vudovn/ag-kit/latest", {
+        const response = await fetch("https://registry.npmjs.org/arandu/latest", {
             signal: controller.signal,
         });
         clearTimeout(timeoutId);
@@ -79,7 +79,7 @@ const showUpdateNotification = (latestVersion) => {
         chalk.yellow(`
   ┌────────────────────────────────────────────────────────┐
   │  Update available: ${chalk.red(pkg.version)} → ${chalk.green(latestVersion)}
-  │  Run: ${chalk.cyan("npm install -g @vudovn/ag-kit")}
+  │  Run: ${chalk.cyan("npm install -g arandu")}
   └────────────────────────────────────────────────────────┘
   `),
     );
@@ -152,7 +152,7 @@ export const installOrUpdate = async (options = {}, mode = "init") => {
     const exists = await fse.pathExists(agentDir);
 
     if (mode === "update" && !exists) {
-        throw new Error(`Could not find ${AGENT_FOLDER} at ${targetDir}. Run ag-kit init first.`);
+        throw new Error(`Could not find ${AGENT_FOLDER} at ${targetDir}. Run arandu init first.`);
     }
 
     const approved = await requireConfirmation({
@@ -250,7 +250,7 @@ export const installOrUpdate = async (options = {}, mode = "init") => {
             if (report.summary.conflicts) {
                 console.log(
                     chalk.yellow(
-                        `Incoming conflict copies are stored under ${AGENT_FOLDER}/.ag-kit/conflicts/${runId}`,
+                        `Incoming conflict copies are stored under ${AGENT_FOLDER}/.arandu/conflicts/${runId}`,
                     ),
                 );
             }
@@ -335,7 +335,7 @@ export const statusCommand = async (options) => {
     const agentDir = path.join(targetDir, AGENT_FOLDER);
     const updatePromise = checkUpdate(options.quiet);
 
-    console.log(chalk.blueBright("\nAntigravity Kit Status\n"));
+    console.log(chalk.blueBright("\nArandu Status\n"));
     console.log(`CLI version: ${chalk.cyan(pkg.version)}`);
 
     if (await fse.pathExists(agentDir)) {
@@ -352,7 +352,7 @@ export const statusCommand = async (options) => {
         console.log(chalk.gray("────────────────────────────────────────\n"));
     } else {
         console.log(chalk.red("[X] Not installed"));
-        console.log(chalk.yellow(`Run ${chalk.cyan("ag-kit init")} to install.\n`));
+        console.log(chalk.yellow(`Run ${chalk.cyan("arandu init")} to install.\n`));
     }
 
     const latestVersion = await updatePromise;
@@ -368,8 +368,8 @@ export const buildProgram = () => {
     ).choices(["merge", "replace"]).default("merge");
 
     program
-        .name("ag-kit")
-        .description("CLI tool to install and safely manage Antigravity Kit")
+        .name("arandu")
+        .description("CLI tool to install and safely manage Arandu")
         .version(pkg.version, "-v, --version", "Display version number");
 
     program

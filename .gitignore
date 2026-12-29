@@ -6,9 +6,9 @@ build/
 dist/
 coverage/
 
-# AG Kit temporary and backup data
+# Arandu temporary and backup data
 .temp_ag_kit/
-.ag-kit-backups/
+.arandu-backups/
 
 # Local editor / OS files
 .DS_Store
@@ -19,7 +19,7 @@ __pycache__/
 .ruff_cache/
 
 # Project-local/private directories
-/ag-kit-doc/
+/arandu-doc/
 /tests/
 /others/
 /.claude/

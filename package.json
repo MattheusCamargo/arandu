@@ -1,14 +1,14 @@
 {
-  "name": "ag-kit",
-  "version": "2026.8.31",
-  "description": "Antigravity-first AI agent engineering kit with rules, skills, workflows, orchestration, MCP guidance, and safety hooks",
+  "name": "arandu",
+  "version": "0.1.0",
+  "description": "Opinionated 360° AI agent engineering framework",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vudovn/ag-kit.git"
+    "url": "git+https://github.com/MattheusCamargo/arandu.git"
   },
-  "homepage": "https://github.com/vudovn/ag-kit#readme",
+  "homepage": "https://github.com/MattheusCamargo/arandu#readme",
   "bugs": {
-    "url": "https://github.com/vudovn/ag-kit/issues"
+    "url": "https://github.com/MattheusCamargo/arandu/issues"
   },
   "keywords": [
     "ag-kit",

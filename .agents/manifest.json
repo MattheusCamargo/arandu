@@ -430,7 +430,7 @@
     "rulesApi": "1.0.0",
     "workflowApi": "1.0.0"
   },
-  "kitVersion": "2026.8.31",
+  "kitVersion": "0.1.0",
   "rules": {
     "arandu-protocol": {
       "path": "rules/arandu-protocol.md",

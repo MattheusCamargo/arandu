@@ -1,7 +1,7 @@
 {
-  "name": "@vudovn/ag-kit",
-  "version": "2026.8.31",
-  "description": "CLI tool to install Antigravity Kit - AI Agent templates",
+  "name": "arandu",
+  "version": "0.1.0",
+  "description": "CLI tool to install Arandu — 360° AI Agent engineering framework",
   "main": "bin/index.js",
   "type": "module",
   "engines": {
@@ -11,7 +11,7 @@
     "test": "node --test test/*.test.js"
   },
   "bin": {
-    "ag-kit": "bin/index.js"
+    "arandu": "bin/index.js"
   },
   "files": [
     "bin",
@@ -19,21 +19,26 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vudovn/ag-kit.git"
+    "url": "git+https://github.com/MattheusCamargo/arandu.git"
   },
-  "homepage": "https://ag-kit.unikorn.vn/docs",
+  "homepage": "https://github.com/MattheusCamargo/arandu#readme",
   "bugs": {
-    "url": "https://github.com/vudovn/ag-kit/issues"
+    "url": "https://github.com/MattheusCamargo/arandu/issues"
   },
   "keywords": [
+    "arandu",
     "antigravity",
+    "claude-code",
+    "opencode",
     "cli",
     "ai",
     "agent",
     "gemini",
-    "skills"
+    "skills",
+    "sdd",
+    "adr"
   ],
-  "author": "Do Van Vu",
+  "author": "Mattheus Camargo",
   "license": "MIT",
   "dependencies": {
     "chalk": "^5.6.2",
