@@ -402,7 +402,7 @@ def main() -> int:
     if args.as_json:
         print(json.dumps(payload, indent=2, ensure_ascii=False))
     else:
-        print(f"AG Kit self-validation: {root}")
+        print(f"Arandu self-validation: {root}")
         for item in findings:
             print(f"[{item.severity.upper()}] {item.file}:{item.line} {item.code} - {item.message}")
         print(f"Summary: {len(errors)} error(s), {len(warnings)} warning(s)")

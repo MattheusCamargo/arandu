@@ -31,7 +31,7 @@ const showBanner = (quiet = false) => {
     console.log(
         chalk.blueBright(`
     ╔══════════════════════════════════════╗
-    ║        ANTIGRAVITY KIT CLI           ║
+    ║            ARANDU CLI                ║
     ╚══════════════════════════════════════╝
     `),
     );
